@@ -1,0 +1,9 @@
+Flask==3.1.1
+Flask-SQLAlchemy
+Flask-Bcrypt
+Flask-JWT-Extended
+Flask-Cors
+flasgger==0.9.7.1
+requests
+gunicorn
+psycopg2-binary
